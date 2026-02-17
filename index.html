@@ -4,23 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Debugging Activity</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./styles.css"><!-- Corrected file name to styles.css -->
 </head>
 <body>
     <header>
         <h1>Debugging Activity</h1>
     </header>
     <nav>
-        <ul style="color: brown;">
+        <ul> <!-- Removed inline style; because it is already in Styles.css so it should be <ul>. -->
             <li><a href="#">Home</a></li>
-            <li><a href="#">About</li>
+            <li><a href="#">About</a></li><!-- Added missing </a> -->
             <li><a href="#">Services</a></li>
             <li><a href="#">Contact</a></li>
         </ul>
     </nav>
     <main>
         <section>
-            <h2>About Us
+            <h2>About Us</h2><!-- Added missing </h2> -->
             <p>Welcome to our website. We provide top-notch services in various fields.</p>
         </section>
         <section>
@@ -34,13 +34,14 @@
         <section>
             <h2>Contact Us</h2>
             <form action="submit.php" method="post">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name">
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
-                <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here"></textarea>
+                <label>Name:</label>
+                <input type="text">
+                <label>Email:</label>
+                <input type="email">
+                <textarea placeholder="Enter your message here"></textarea>
                 <button type="submit">Send</button>
-            
+                
+            </form><!-- Added missing </form> -->
         </section>
     </main>
     <footer>

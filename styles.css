@@ -1,5 +1,6 @@
 /* styles.css */
-body 
+
+body {/* Added missing { after body */
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
@@ -7,7 +8,7 @@ body
     overflow-x: hidden;
 }
 
-heade {
+header { /* Corrected selector name from heade → header */
     background-color: #333;
     color: #fff;
     padding: 20px;
@@ -32,15 +33,15 @@ nav ul li a {
 
 main section {
     margin: 20px;
-
+} /* Added missing closing } */
 
 footer {
     position: absolute;
-    bottom: 0
+    bottom: 0;/* Added missing semicolon after bottom: 0 */
     right: 0;
     width: 100vw;
     background-color: #333;
     color: #fff;
     padding: 10px;
-    text-align center;
+    text-align: center;/* Added missing colon after text-align */
 }
